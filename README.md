@@ -4,7 +4,7 @@
 
 ## Демо
 
-После публикации GitHub Pages игра будет доступна по адресу: **https://lndtrkn-rgb.github.io/Script/**.
+После включения GitHub Pages игра будет доступна по адресу: **https://lndtrkn-rgb.github.io/Script/**.
 
 ## Как играть
 
@@ -29,8 +29,13 @@
 - `style.css` — оформление и адаптивная верстка.
 - `game.js` — игровой цикл, Canvas-рендер, управление, столкновения, очки и рекорд.
 - `audio.js` — процедурные звуки на Web Audio API.
-- `.github/workflows/pages.yml` — автоматическая публикация на GitHub Pages.
+- `.gitignore` — системные файлы, временные данные и IDE.
 
-## Публикация
+## Публикация на GitHub Pages
 
-Workflow публикует корень репозитория при каждом push в `main`. В настройках репозитория выберите **Settings → Pages → Build and deployment → GitHub Actions**, если GitHub попросит указать источник. Демо откроется по ссылке выше после успешного первого deployment.
+1. Откройте **Settings → Pages** в репозитории.
+2. В разделе **Build and deployment** выберите источник **Deploy from a branch**.
+3. Выберите ветку **main** и папку **/(root)**, затем нажмите **Save**.
+4. Дождитесь публикации и откройте **https://lndtrkn-rgb.github.io/Script/**.
+
+После каждого push в `main` GitHub Pages будет обновлять игру автоматически.
